@@ -4,8 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ParcelleController;
 
 // On redirige la page d'accueil (/) directement vers la liste des parcelles
-// Route::get('/', [ParcelleController::class, 'index']
-// );
+Route::get('/', [ParcelleController::class, 'index']);
 
 Route::get('/test', function(){
     return view('parcelles.create') ;  

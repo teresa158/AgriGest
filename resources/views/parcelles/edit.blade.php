@@ -5,7 +5,7 @@
 @section('content')
 <div class="card shadow-sm mx-auto" style="max-width: 600px;">
     <div class="card-header bg-warning text-dark">
-        <h4 class="mb-0">Modifier la parcelle : {{ $parcelle->nom }}</h4>
+        <h4 class="mb-0">Modifier la parcelle : </h4>
     </div>
     <div class="card-body">
         <form action="{{ route('parcelles.update', $parcelle) }}" method="POST">

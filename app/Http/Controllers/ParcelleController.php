@@ -59,7 +59,8 @@ class ParcelleController extends Controller
      */
     public function show(string $id)
     {
-            return view ('parcelles.show') ;
+        $parcelle = Parcelle::findOrFail($id);
+        return view('parcelles.show', compact('parcelle'));
     }
 
     /**
@@ -67,7 +68,8 @@ class ParcelleController extends Controller
      */
     public function edit(string $id)
     {
-        return view ('parcelles.edit') ;
+        $parcelle = Parcelle::findOrFail($id);
+        return view('parcelles.edit', compact('parcelle'));
     }
 
     /**

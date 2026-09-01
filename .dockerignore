@@ -1,0 +1,12 @@
+.git
+.gitignore
+.gitattributes
+.env
+vendor/
+node_modules/
+npm-debug.log
+docker-compose.yml
+Dockerfile
+.dockerignore
+storage/*.key
+.phpunit.result.cache
